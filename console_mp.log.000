@@ -1,0 +1,411 @@
+Build r5369
+logfile opened on Wed Nov 25 21:30:45 2026
+
+Searching for files required to download mod: "mods/mp_bettergungame" map: ""
+found 4 files required for mod download!
+Current language: english
+Current search path:
+C:\Users\User\AppData\Local\Plutonium\storage\t6/mods/mp_bettergungame
+C:\Users\User\AppData\Local\Plutonium\storage\t6/raw
+C:\Users\User\AppData\Local\Plutonium\storage\t6//
+C:\Users\User\AppData\Local\Plutonium\storage\t6/players
+D:\Games\pluto_t6_full_game/mods/mp_bettergungame
+D:\Games\pluto_t6_full_game/usermaps
+C:\Users\User\AppData\Local\Plutonium\storage\t6/main
+D:\Games\pluto_t6_full_game/main
+D:\Games\pluto_t6_full_game/main_shared
+D:\Games\pluto_t6_full_game/players
+execing default_mp.cfg
+execing default_statversion.cfg
+completed execing default_statversion.cfg
+execing thumbstick_default.cfg
+completed execing thumbstick_default.cfg
+execing buttons_default.cfg
+completed execing buttons_default.cfg
+completed execing default_mp.cfg
+execing plutonium_mp.cfg
+con_gameMsgWindow0Filter will be changed upon restarting.
+con_gameMsgWindow1Filter will be changed upon restarting.
+con_gameMsgWindow2Filter will be changed upon restarting.
+con_gameMsgWindow3Filter will be changed upon restarting.
+g_redCrosshairs will be changed upon restarting.
+loc_forceEnglish will be changed upon restarting.
+r_aaSamples will be changed upon restarting.
+r_aspectRatio will be changed upon restarting.
+r_customMode will be changed upon restarting.
+r_fullscreen will be changed upon restarting.
+r_ignorehwgamma will be changed upon restarting.
+r_monitor will be changed upon restarting.
+r_texFilterQuality will be changed upon restarting.
+completed execing plutonium_mp.cfg
+execing default_mp_controls_english.cfg
+completed execing default_mp_controls_english.cfg
+r_aaSamples will be changed upon restarting.
+r_fullscreen will be changed upon restarting.
+r_monitor will be changed upon restarting.
+r_texFilterQuality will be changed upon restarting.
+fs_game is write protected
+execing ragdoll.cfg
+completed execing ragdoll.cfg
+'0' is not a valid value for dvar 'r_brightness'
+  Domain is any number from 0.5 to 1.5
+Loading fastfile patch_mp
+Loading fastfile plutonium_mp
+Loading fastfile en_patch_mp
+Loading fastfile en_plutonium_mp
+Loading fastfile code_post_gfx_mp
+Loading fastfile en_code_post_gfx_mp
+Attempting to load soundbank mpl_patch.all
+Soundbank mpl_patch.all has stream asset bank mpl_patch.all.sabs
+Soundbank mpl_patch.all has load asset bank mpl_patch.all.sabl
+Zone patch_mp is trying to find ipak patch_mp in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: patch_mp
+Zone patch_mp is trying to find ipak base in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: base
+Zone patch_mp is trying to find ipak mp in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: mp
+Zone patch_mp is trying to find ipak so in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: so
+Zone patch_mp is trying to find ipak en_base in D:\Games\pluto_t6_full_game\zone\english\
+Added ipak file: en_base
+Zone patch_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: lowmip
+Zone patch_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: lowmip
+Zone patch_mp is trying to find ipak code_post_gfx_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: code_post_gfx_mp
+Zone patch_mp is trying to find ipak code_post_gfx_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: code_post_gfx_mp
+Zone patch_mp is trying to find ipak common_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: common_mp
+Zone patch_mp is trying to find ipak common_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: common_mp
+Zone patch_mp is trying to find ipak patch_all in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: patch_all
+Zone patch_mp is trying to find ipak patch_all in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: patch_all
+Attempting to load soundbank mpl_patch.english
+Soundbank mpl_patch.english has no asset bank
+Attempting to load soundbank cmn_root.all
+Soundbank cmn_root.all has stream asset bank cmn_root.all.sabs
+Soundbank cmn_root.all has load asset bank cmn_root.all.sabl
+Attempting to load soundbank mpl_code_post_gfx.all
+Soundbank mpl_code_post_gfx.all has stream asset bank mpl_code_post_gfx.all.sabs
+Soundbank mpl_code_post_gfx.all has load asset bank mpl_code_post_gfx.all.sabl
+Zone code_post_gfx_mp is trying to find ipak code_post_gfx_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: code_post_gfx_mp
+Zone code_post_gfx_mp is trying to find ipak code_post_gfx_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: code_post_gfx_mp
+Zone code_post_gfx_mp is trying to find ipak base in D:\Games\pluto_t6_full_game\zone\all\
+ipak base already loaded
+Zone code_post_gfx_mp is trying to find ipak mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak mp already loaded
+Zone code_post_gfx_mp is trying to find ipak so in D:\Games\pluto_t6_full_game\zone\all\
+ipak so already loaded
+Zone code_post_gfx_mp is trying to find ipak en_base in D:\Games\pluto_t6_full_game\zone\english\
+ipak en_base already loaded
+Zone code_post_gfx_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: lowmip
+Zone code_post_gfx_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: lowmip
+Attempting to load soundbank cmn_root.english
+Soundbank cmn_root.english has stream asset bank cmn_root.english.sabs
+Attempting to load soundbank mpl_code_post_gfx.english
+Soundbank mpl_code_post_gfx.english has stream asset bank mpl_code_post_gfx.english.sabs
+Built adjacency info for IPaks 93ms
+Could not load image "$lineargray".
+Could not load material "debug_sphere_exterior".
+Could not load material "debug_sphere_interior".
+Could not load material "$floatz_donotremove".
+Could not load material "$processed_floatz_donotremove".
+Could not load material "$ps3_aadownsample_donotremove".
+Could not load material "zombie_darkness".
+Could not load material "revivefx".
+Could not load material "resample_matrix".
+Could not load material "$ps3_reload_zcull_donotremove".
+Could not load material "mc/mtl_predator".
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\mpl_patch.all.sabs : 65b606e5b9c66f10b99d69f4b767f909
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\mpl_patch.all.sabl : bca0bf5681da22ba412c639e661a8138
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\cmn_root.all.sabs : 8f009a81af5a463f5f59e7436df20956
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\cmn_root.all.sabl : d6970e932b2bef5b4ded5948bcdc31fe
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\mpl_code_post_gfx.all.sabs : 069b0c8fd4842124e6a967514eae6ca3
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\mpl_code_post_gfx.all.sabl : d34a99d2f5f18a4361fed0fc708442af
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\cmn_root.english.sabs : 928a30a77986e6193280316d5abbd430
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\mpl_code_post_gfx.english.sabs : 1ed99baadb8e6adfabcc0b8f1445336b
+execing default_720p.cfg
+completed execing default_720p.cfg
+execing default_mp_gamesettings.cfg
+execing mp/gamesettings_default.cfg
+completed execing mp/gamesettings_default.cfg
+execing mp/gamesettings_tdm.cfg
+completed execing mp/gamesettings_tdm.cfg
+cg_hudGrenadeIconMaxRangeFrag is cheat protected
+cg_drawCrosshair is cheat protected
+cg_drawCrosshairNames is cheat protected
+revive_time_taken is cheat protected
+execing default_mp_gametypes.cfg
+Unknown command "resetCustomGametype"
+completed execing default_mp_gametypes.cfg
+completed execing default_mp_gamesettings.cfg
+bound socket to localhost:4976
+fs_game is write protected
+execing mp/reset_classes_offline.cfg
+completed execing mp/reset_classes_offline.cfg
+execing buttons_default.cfg
+completed execing buttons_default.cfg
+execing buttons_default.cfg
+completed execing buttons_default.cfg
+execing thumbstick_default.cfg
+completed execing thumbstick_default.cfg
+execing buttons_default.cfg
+completed execing buttons_default.cfg
+execing buttons_default.cfg
+completed execing buttons_default.cfg
+execing thumbstick_default.cfg
+completed execing thumbstick_default.cfg
+execing mp/default_emblems.cfg
+completed execing mp/default_emblems.cfg
+PMem_Init: Allocated 0x30000000 bytes at 0x1D7E0000
+--- Common Initialization Complete ---
+Unknown command "t6mp"
+fs_game is write protected
+DB_FlushGump 0
+Sys_GumpFlushed set gumpFlushedEvent
+DB_FlushGump 1
+Sys_GumpFlushed set gumpFlushedEvent
+DB_FlushGump 2
+Sys_GumpFlushed set gumpFlushedEvent
+DB_FlushGump 3
+Sys_GumpFlushed set gumpFlushedEvent
+Loading fastfile patch_ui_mp
+Loading fastfile en_ui_mp
+Loading fastfile ui_mp
+Attempting to load soundbank mpl_patch_ui.all
+Soundbank mpl_patch_ui.all has no asset bank
+Zone ui_mp is trying to find ipak ui_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: ui_mp
+Zone ui_mp is trying to find ipak ui_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: ui_mp
+Zone ui_mp is trying to find ipak base in D:\Games\pluto_t6_full_game\zone\all\
+ipak base already loaded
+Zone ui_mp is trying to find ipak mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak mp already loaded
+Zone ui_mp is trying to find ipak so in D:\Games\pluto_t6_full_game\zone\all\
+ipak so already loaded
+Zone ui_mp is trying to find ipak en_base in D:\Games\pluto_t6_full_game\zone\english\
+ipak en_base already loaded
+Zone ui_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: lowmip
+Zone ui_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: lowmip
+Zone ui_mp is trying to find ipak code_post_gfx_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: code_post_gfx_mp
+Zone ui_mp is trying to find ipak code_post_gfx_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: code_post_gfx_mp
+Zone ui_mp is trying to find ipak common_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: common_mp
+Zone ui_mp is trying to find ipak common_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: common_mp
+Built adjacency info for IPaks 10ms
+Bound DW addr to 192.168.56.1:3074
+Bound DW port to 3074
+Loading fastfile ffotd_tu17_mp_147
+Built adjacency info for IPaks 10ms
+execing mp/ffotd_settings.cfg
+Unknown command "maxNumAvatarOffers"
+execing dvar_defaults.cfg
+cg_hudGrenadeIconMaxRangeFrag is cheat protected
+ragdoll_explode_force is cheat protected
+ragdoll_explode_upbias is cheat protected
+jump_height is cheat protected
+jump_slowdownEnable is cheat protected
+bg_fallDamageMinHeight is cheat protected
+bg_fallDamageMaxHeight is cheat protected
+completed execing dvar_defaults.cfg
+execing blackbox.cfg
+Unknown command "bbdisable"
+Unknown command "bbenable"
+Unknown command "bbenable"
+Unknown command "bbenable"
+Unknown command "bbenable"
+Unknown command "bbenable"
+completed execing blackbox.cfg
+completed execing mp/ffotd_settings.cfg
+Loading fastfile common_mp
+Loading fastfile common_patch_mp
+Loading fastfile en_common_mp
+'1800' is not a valid value for dvar 'YouTube_timeToRecoverFromLowStreamViewers'
+  Domain is any integer from 0 to 1000
+Attempting to load soundbank mpl_common.all
+Soundbank mpl_common.all has stream asset bank mpl_common.all.sabs
+Soundbank mpl_common.all has load asset bank mpl_common.all.sabl
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\mpl_common.all.sabs : 4d241064d8d2cc5d12a6d5203b616c3a
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\mpl_common.all.sabl : 417ceb3461b861c8317154ff592e3e57
+Attempting to load soundbank mpl_common.english
+Soundbank mpl_common.english has stream asset bank mpl_common.english.sabs
+Built adjacency info for IPaks 9ms
+SOUND Header load success for D:\Games\pluto_t6_full_game\sound\mpl_common.english.sabs : f58c2a3f7643c67b095d919fb2f11c24
+Loading fastfile dlc0_load_mp
+Loading fastfile dlczm0_load_mp
+Loading fastfile dlc1_load_mp
+Loading fastfile dlc2_load_mp
+Loading fastfile dlc3_load_mp
+Loading fastfile dlc4_load_mp
+Loading fastfile dlc0dd_load_mp
+Loading fastfile seasonpass_load_mp
+Loading fastfile en_dlc0_load_mp
+Loading fastfile en_dlczm0_load_mp
+Loading fastfile en_dlc1_load_mp
+Loading fastfile en_dlc2_load_mp
+Loading fastfile en_dlc3_load_mp
+Loading fastfile en_dlc4_load_mp
+Loading fastfile en_dlc0dd_load_mp
+Loading fastfile en_seasonpass_load_mp
+Zone dlc0_load_mp is trying to find ipak dlc0_load_mp in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: dlc0_load_mp
+Zone dlc0_load_mp is trying to find ipak base in D:\Games\pluto_t6_full_game\zone\all\
+ipak base already loaded
+Zone dlc0_load_mp is trying to find ipak mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak mp already loaded
+Zone dlc0_load_mp is trying to find ipak so in D:\Games\pluto_t6_full_game\zone\all\
+ipak so already loaded
+Zone dlc0_load_mp is trying to find ipak en_base in D:\Games\pluto_t6_full_game\zone\english\
+ipak en_base already loaded
+Zone dlc0_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: lowmip
+Zone dlc0_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: lowmip
+Zone dlc0_load_mp is trying to find ipak dlc0 in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: dlc0
+Zone dlc1_load_mp is trying to find ipak dlc1_load_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: dlc1_load_mp
+Zone dlc1_load_mp is trying to find ipak dlc1_load_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: dlc1_load_mp
+Zone dlc1_load_mp is trying to find ipak base in D:\Games\pluto_t6_full_game\zone\all\
+ipak base already loaded
+Zone dlc1_load_mp is trying to find ipak mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak mp already loaded
+Zone dlc1_load_mp is trying to find ipak so in D:\Games\pluto_t6_full_game\zone\all\
+ipak so already loaded
+Zone dlc1_load_mp is trying to find ipak en_base in D:\Games\pluto_t6_full_game\zone\english\
+ipak en_base already loaded
+Zone dlc1_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: lowmip
+Zone dlc1_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: lowmip
+Zone dlc1_load_mp is trying to find ipak dlc1 in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: dlc1
+Zone dlc2_load_mp is trying to find ipak dlc2_load_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: dlc2_load_mp
+Zone dlc2_load_mp is trying to find ipak dlc2_load_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: dlc2_load_mp
+Zone dlc2_load_mp is trying to find ipak base in D:\Games\pluto_t6_full_game\zone\all\
+ipak base already loaded
+Zone dlc2_load_mp is trying to find ipak mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak mp already loaded
+Zone dlc2_load_mp is trying to find ipak so in D:\Games\pluto_t6_full_game\zone\all\
+ipak so already loaded
+Zone dlc2_load_mp is trying to find ipak en_base in D:\Games\pluto_t6_full_game\zone\english\
+ipak en_base already loaded
+Zone dlc2_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: lowmip
+Zone dlc2_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: lowmip
+Zone dlc2_load_mp is trying to find ipak dlc2 in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: dlc2
+Zone dlc3_load_mp is trying to find ipak dlc3_load_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: dlc3_load_mp
+Zone dlc3_load_mp is trying to find ipak dlc3_load_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: dlc3_load_mp
+Zone dlc3_load_mp is trying to find ipak base in D:\Games\pluto_t6_full_game\zone\all\
+ipak base already loaded
+Zone dlc3_load_mp is trying to find ipak mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak mp already loaded
+Zone dlc3_load_mp is trying to find ipak so in D:\Games\pluto_t6_full_game\zone\all\
+ipak so already loaded
+Zone dlc3_load_mp is trying to find ipak en_base in D:\Games\pluto_t6_full_game\zone\english\
+ipak en_base already loaded
+Zone dlc3_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: lowmip
+Zone dlc3_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: lowmip
+Zone dlc3_load_mp is trying to find ipak dlc3 in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: dlc3
+Zone dlc4_load_mp is trying to find ipak dlc4_load_mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: dlc4_load_mp
+Zone dlc4_load_mp is trying to find ipak dlc4_load_mp in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: dlc4_load_mp
+Zone dlc4_load_mp is trying to find ipak base in D:\Games\pluto_t6_full_game\zone\all\
+ipak base already loaded
+Zone dlc4_load_mp is trying to find ipak mp in D:\Games\pluto_t6_full_game\zone\all\
+ipak mp already loaded
+Zone dlc4_load_mp is trying to find ipak so in D:\Games\pluto_t6_full_game\zone\all\
+ipak so already loaded
+Zone dlc4_load_mp is trying to find ipak en_base in D:\Games\pluto_t6_full_game\zone\english\
+ipak en_base already loaded
+Zone dlc4_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\all\
+ipak file not found: lowmip
+Zone dlc4_load_mp is trying to find ipak lowmip in D:\Games\pluto_t6_full_game\zone\english\
+ipak file not found: lowmip
+Zone dlc4_load_mp is trying to find ipak dlc4 in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: dlc4
+Built adjacency info for IPaks 71ms
+Loading fastfile mod
+Loading fastfile mod_load
+Loading fastfile mod_patch
+Adding prioritized sound bank "mod.all" from zone "mod"
+Attempting to load soundbank mod.all
+Soundbank mod.all has load asset bank mod.all.sabl
+Adding prioritized sound bank "wpn_dragunov.all" from zone "mod"
+Attempting to load soundbank wpn_dragunov.all
+Soundbank wpn_dragunov.all has no asset bank
+Adding prioritized sound bank "wpn_barrettm82.all" from zone "mod"
+Attempting to load soundbank wpn_barrettm82.all
+Soundbank wpn_barrettm82.all has no asset bank
+Adding prioritized sound bank "wpn_ak74u.all" from zone "mod"
+Attempting to load soundbank wpn_ak74u.all
+Soundbank wpn_ak74u.all has no asset bank
+Adding prioritized sound bank "wpn_spas.all" from zone "mod"
+Attempting to load soundbank wpn_spas.all
+Soundbank wpn_spas.all has no asset bank
+Adding prioritized sound bank "wpn_metalstormsnp.all" from zone "mod"
+Attempting to load soundbank wpn_metalstormsnp.all
+Soundbank wpn_metalstormsnp.all has no asset bank
+Adding prioritized sound bank "wpn_m32_titus.all" from zone "mod"
+Attempting to load soundbank wpn_m32_titus.all
+Soundbank wpn_m32_titus.all has no asset bank
+Adding prioritized sound bank "wpn_1911.all" from zone "mod"
+Attempting to load soundbank wpn_1911.all
+Soundbank wpn_1911.all has no asset bank
+Adding prioritized sound bank "wpn_browninghp.all" from zone "mod"
+Attempting to load soundbank wpn_browninghp.all
+Soundbank wpn_browninghp.all has no asset bank
+SOUND Header load success for C:\Users\User\AppData\Local\Plutonium\storage\t6\mods/mp_bettergungame\mod.all.sabl : cccccccccccccccccccccccccccccccc
+Zone mod is trying to find ipak mod in D:\Games\pluto_t6_full_game\zone\all\
+Added ipak file: mod
+Built adjacency info for IPaks 21ms
+execing default_mp_gamesettings.cfg
+execing mp/gamesettings_default.cfg
+completed execing mp/gamesettings_default.cfg
+execing mp/gamesettings_tdm.cfg
+completed execing mp/gamesettings_tdm.cfg
+cg_hudGrenadeIconMaxRangeFrag is cheat protected
+cg_drawCrosshair is cheat protected
+cg_drawCrosshairNames is cheat protected
+ui_hud_hardcore is cheat protected
+'24' is not a valid value for dvar 'sv_maxclients'
+  Domain is any integer from 1 to 18
+scr_xpscale cannot be modified
+revive_time_taken is cheat protected
+execing default_mp_gametypes.cfg
+Unknown command "resetCustomGametype"
+completed execing default_mp_gametypes.cfg
+completed execing default_mp_gamesettings.cfg
+execing buttons_default.cfg
+completed execing buttons_default.cfg
+execing buttons_default.cfg
+completed execing buttons_default.cfg
+execing thumbstick_default.cfg
+completed execing thumbstick_default.cfg
+r_aaSamples will be changed upon restarting.
+r_fullscreen
